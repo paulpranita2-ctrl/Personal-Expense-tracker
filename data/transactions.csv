@@ -1,0 +1,4 @@
+id,type,amount,date,category,description,paymentMode
+1,INCOME,30000.0,2026-12-01,SALARY,Monthly stipend,
+2,EXPENSE,450.0,2026-12-02,FOOD,Canteen lunch,UPI
+3,EXPENSE,120.0,2026-12-03,TRANSPORT,Bus pass top-up,CASH
